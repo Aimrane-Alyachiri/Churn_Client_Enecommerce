@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+
+.ipynb_checkpoints/
+.jupyter/
+
+.venv/
+venv/
+env/
+
+.DS_Store
+Thumbs.db
+
+# Fichiers generes localement
+*.log
+
+# A garder hors GitHub si les versions futures deviennent volumineuses.
+# Le modele actuel est petit (~1 MB), donc il peut rester dans le repo.
+# models/*.joblib
+# data/*.csv
